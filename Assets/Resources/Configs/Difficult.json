@@ -1,0 +1,36 @@
+{
+  "root": [
+    {
+      "StarRating": 1,
+      "Coefficient": 0.5
+     
+
+    },
+    {
+      "StarRating": 2,
+      "Coefficient": 0.75
+      
+
+    },
+    {
+      "StarRating": 3,
+      "Coefficient": 1
+      
+
+    },
+    {
+      "StarRating": 4,
+      "Coefficient": 1.25
+
+      
+
+    },
+    {
+      "StarRating": 5,
+      "Coefficient":1.5
+
+      
+
+    }
+  ]
+}

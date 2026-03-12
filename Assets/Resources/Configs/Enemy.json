@@ -1,0 +1,64 @@
+{
+  "root": [
+    {
+      "character_min": 1,
+      "character_max": 3,
+      "speed_level": "极快 (SS)",
+      "speed_coefficientmin": 1.2,
+      "speed_coefficientmax": 1.5,
+      "damage_weight": 0.5,
+      "recommended_monster_type": "量大脆皮",
+      "coin": 2
+    },
+    {
+      "character_min": 4,
+      "character_max": 5,
+      "speed_level": "快 (S)",
+      "speed_coefficientmin": 1.0,
+      "speed_coefficientmax": 1.2,
+      "damage_weight": 0.8,
+      "recommended_monster_type": "普通侦察兵",
+      "coin": 4
+    },
+    {
+      "character_min": 6,
+      "character_max": 7,
+      "speed_level": "中等 (A)",
+      "speed_coefficientmin": 1.0,
+      "speed_coefficientmax": 1.2,
+      "damage_weight": 1,
+      "recommended_monster_type": "标准步兵",
+      "coin": 6
+    },
+    {
+      "character_min": 8,
+      "character_max": 9,
+
+      "speed_level": "较慢 (B)",
+      "speed_coefficientmin": 1.0,
+      "speed_coefficientmax": 1.2,
+      "damage_weight": 1.5,
+      "recommended_monster_type": "精英卫兵",
+      "coin": 8
+    },
+    {
+      "character_min": 10,
+      "character_max": 12,
+      "speed_level": "慢 (C)",
+      "speed_coefficientmin": 0.8,
+      "speed_coefficientmax": 1.0,
+      "damage_weight": 2.5,
+      "recommended_monster_type": "巨型坦克",
+      "coin": 10
+    },
+    {
+      "character_min": "13",
+      "speed_level": "极慢 (D)",
+      "speed_coefficientmin":1.0 ,
+      "speed_coefficientmax": 1.2,
+      "damage_weight": 5,
+      "recommended_monster_type": "Boss级怪物",
+      "coin": 12
+    }
+  ]
+}

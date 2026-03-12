@@ -1,0 +1,116 @@
+{
+  "root": {
+    "Effect": [
+      {
+        "name": "全屏冰冻",
+        "desc": "暂停当所有敌人的行动",
+        "options": [
+          {
+            "label": "1s",
+            "value": 10
+          },
+          {
+            "label": "1.5s",
+            "value": 100
+          },
+          {
+            "label": "2s",
+            "value": 200
+          },
+          {
+            "label": "2.5s",
+            "value": 300
+          },
+          {
+            "label": "3s",
+            "value": 400
+          }
+        ]
+      },
+      {
+        "name": "自动爆发",
+        "desc": "可以通过点击的方式攻击敌人",
+        "options": [
+          {
+            "label": "1s",
+            "value": 10
+          },
+          {
+            "label": "1.5s",
+            "value": 100
+          },
+          {
+            "label": "2s",
+            "value": 200
+          },
+          {
+            "label": "2.5s",
+            "value": 300
+          },
+          {
+            "label": "3s",
+            "value": 400
+          }
+        ]
+      },
+      {
+        "name": "猎人协议",
+        "desc": "提升获得的经验值",
+        "options": [
+          {
+            "label": "10%",
+            "value": 200
+          },
+          {
+            "label": "20%",
+            "value": 400
+          },
+          {
+            "label": "30%",
+            "value": 800
+          }
+        ]
+      },
+      {
+        "name": "全屏核爆",
+        "desc": "消灭大范围的敌人",
+        "options": [
+          {
+            "label": "1/2屏",
+            "value": 100
+          },
+          {
+            "label": "2/3屏",
+            "value": 200
+          },
+          {
+            "label": "全屏",
+            "value": 300
+          }
+        ]
+      },
+      {
+        "name": "防火墙护盾",
+        "desc": "提升生命值",
+        "options": [
+          {
+            "label": "20",
+            "value": 50
+          },
+          {
+            "label": "50",
+            "value": 100
+          },
+          {
+            "label": "80",
+            "value": 200
+          },
+          {
+            "label": "100",
+            "value": 300
+          }
+        ]
+      }
+    ]
+  }
+}

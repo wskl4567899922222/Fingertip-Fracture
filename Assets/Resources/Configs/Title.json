@@ -1,0 +1,36 @@
+{
+  "root": [
+    {
+      "Title_min": 0,
+      "Title_max": 0,
+      "Title": "字母学童"
+
+    },
+    {
+      "Title_min": 1,
+      "Title_max": 5,
+      "Title": "拼词尖兵"
+
+    },
+    {
+      "Title_min": 6,
+      "Title_max": 10,
+      "Title": "句法骑士"
+
+    },
+    {
+      "Title_min": 11,
+      "Title_max": 15,
+
+      "Title": "篇章领主"
+
+    },
+    {
+      "Title_min": 16,
+      "Title_max": 20,
+
+      "Title": "词谕真神"
+
+    }
+  ]
+}

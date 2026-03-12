@@ -1,0 +1,25 @@
+{
+  "root": [
+    {
+      "Name": "CET-6",
+      "WordCount": 3248,
+      "difficult": "Normal",
+      "condition": "六级核心词汇"
+    },
+    {
+      "Name": "CET-4",
+      "WordCount": 4365,
+      "difficult": "Hard",
+      "condition": "四级核心词汇"
+
+    },
+    {
+      "Name": "初中词汇",
+      "WordCount": 1672,
+      "difficult": "Easy",
+      "condition": "初中核心词汇"
+
+    }
+    
+  ]
+}

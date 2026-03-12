@@ -1,0 +1,46 @@
+{
+  "root": [
+    {
+      "word": "UNBELIEVABLE",
+      "length": 12,
+      "recommended_monster_type": "巨型坦克",
+      "tag": "难以置信的！"
+    },
+    {
+      "word": "CONGRATULATIONS",
+      "length": 15,
+      "recommended_monster_type": "Boss 级怪物",
+      "tag": "恭喜通关！"
+    },
+    {
+      "word": "MASTERPIECE",
+      "length": 11,
+      "recommended_monster_type": "巨型坦克",
+      "tag": "杰作！"
+    },
+    {
+      "word": "OUTSTANDING",
+      "length": 11,
+      "recommended_monster_type": "巨型坦克",
+      "tag": "表现杰出！"
+    },
+    {
+      "word": "BREAKTHROUGH",
+      "length": 12,
+      "recommended_monster_type": "巨型坦克",
+      "tag": "突破极限！"
+    },
+    {
+      "word": "INVINCIBLE-MODE",
+      "length": 15,
+      "recommended_monster_type": "Boss 级怪物",
+      "tag": "无敌模式！(含连字符)"
+    },
+    {
+      "word": "HELLO-WORLD",
+      "length": 11,
+      "recommended_monster_type": "巨型坦克",
+      "tag": "极客的问候"
+    }
+  ]
+}

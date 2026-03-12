@@ -1,0 +1,577 @@
+{
+  "root": [
+    {
+      "level": 1,
+      "name": "能量链接",
+      "difficulty_star": 1,
+      "chapter": 1,
+      "enemy_1": {
+        "time": "5s 后",
+        "total_price": 10,
+        "config": [
+          {
+            "enemy": "量大脆皮",
+            "Probability": 0.5
+          },
+          {
+            "enemy": "普通侦察兵",
+            "Probability": 0.5
+          }
+        ]
+      },
+      "enemy_2": {
+        "total_price": 0,
+        "config": []
+      },
+      "enemy_3": {
+        "total_price": 0,
+        "config": []
+      }
+    },
+    {
+      "level": 2,
+      "name": "齿轮工坊",
+      "difficulty_star": 2,
+      "chapter": 1,
+      "enemy_1": {
+        "time": "5s 后",
+        "total_price": 10,
+        "config": [
+          {
+            "enemy": "量大脆皮",
+            "Probability": 1
+          },
+          {
+            "enemy": "普通侦察兵",
+            "Probability": 1
+          }
+        ]
+      },
+      "enemy_2": {
+        "total_price": 0,
+        "config": []
+      },
+      "enemy_3": {
+        "total_price": 0,
+        "config": []
+      }
+    },
+    {
+      "level": 3,
+      "name": "极速光缆",
+      "difficulty_star": 3,
+      "chapter": 1,
+      "enemy_1": {
+        "time": "5s 后",
+        "total_price": 10,
+        "config": [
+          {
+            "enemy": "量大脆皮",
+            "Probability": 0.5
+          },
+          {
+            "enemy": "普通侦察兵",
+            "Probability": 0.5
+          }
+        ]
+      },
+      "enemy_2": {
+        "total_price": 10,
+        "config": [
+          {
+            "enemy": "量大脆皮",
+            "Probability": 0.5
+          },
+          {
+            "enemy": "普通侦察兵",
+            "Probability": 0.5
+          }
+        ]
+      },
+      "enemy_3": {
+        "total_price": 0,
+        "config": []
+      }
+    },
+    {
+      "level": 4,
+      "name": "引擎预热",
+      "difficulty_star": 4,
+      "chapter": 1,
+      "enemy_1": {
+        "time": "5s 后",
+        "total_price": 10,
+        "config": [
+          {
+            "enemy": "量大脆皮",
+            "Probability": 0.5
+          },
+          {
+            "enemy": "普通侦察兵",
+            "Probability": 0.5
+          }
+        ]
+      },
+      "enemy_2": {
+        "total_price": 10,
+        "config": [
+          {
+            "enemy": "标准步兵",
+            "Probability": 1
+          }
+        ]
+      },
+      "enemy_3": {
+        "total_price": 7,
+        "config": [
+          {
+            "enemy": "Boss级怪物",
+            "Probability": 1
+          }
+        ]
+      }
+    },
+    {
+      "level": 5,
+      "name": "火花塞",
+      "difficulty_star": 2,
+      "chapter": 2,
+      "enemy_1": {
+        "time": "3s 后",
+        "total_price": 20,
+        "config": [
+          {
+            "enemy": "普通侦察兵",
+            "Probability": 1
+          }
+        ]
+      },
+      "enemy_2": {
+        "total_price": 20,
+        "config": [
+          {
+            "enemy": "精英卫兵",
+            "Probability": 1
+          }
+        ]
+      },
+      "enemy_3": {
+        "total_price": 0,
+        "config": []
+      }
+    },
+    {
+      "level": 6,
+      "name": "磁悬浮通道",
+      "difficulty_star": 3,
+      "chapter": 2,
+      "enemy_1": {
+        "time": "3s 后",
+        "total_price": 20,
+        "config": [
+          {
+            "enemy": "普通侦察兵",
+            "Probability": 0.5
+          },
+          {
+            "enemy": "标准步兵",
+            "Probability": 0.5
+          }
+        ]
+      },
+      "enemy_2": {
+        "total_price": 20,
+        "config": [
+          {
+            "enemy": "普通侦察兵",
+            "Probability": 0.5
+          },
+          {
+            "enemy": "标准步兵",
+            "Probability": 0.5
+          }
+        ]
+      },
+      "enemy_3": {
+        "total_price": 0,
+        "config": []
+      }
+    },
+    {
+      "level": 7,
+      "name": "红色警报",
+      "difficulty_star": 4,
+      "chapter": 2,
+      "enemy_1": {
+        "time": "3s 后",
+        "total_price": 10,
+        "config": [
+          {
+            "enemy": "普通侦察兵",
+            "Probability": 0.5
+          },
+          {
+            "enemy": "标准步兵",
+            "Probability": 0.5
+          }
+        ]
+      },
+      "enemy_2": {
+        "total_price": 30,
+        "config": [
+          {
+            "enemy": "标准步兵",
+            "Probability": 1
+          }
+        ]
+      },
+      "enemy_3": {
+        "total_price": 0,
+        "config": []
+      }
+    },
+    {
+      "level": 8,
+      "name": "故障扇区",
+      "difficulty_star": 5,
+      "chapter": 2,
+      "enemy_1": {
+        "time": "3s 后",
+        "total_price": 20,
+        "config": [
+          {
+            "enemy": "标准步兵",
+            "Probability": 1
+          }
+        ]
+      },
+      "enemy_2": {
+        "total_price": 20,
+        "config": [
+          {
+            "enemy": "标准步兵",
+            "Probability": 0.5
+          },
+          {
+            "enemy": "精英卫兵",
+            "Probability": 0.5
+          }
+        ]
+      },
+      "enemy_3": {
+        "total_price": 36,
+        "config": [
+          {
+            "enemy": "巨型坦克",
+            "Probability": 6
+          }
+        ]
+      }
+    },
+    {
+      "level": 9,
+      "name": "机械暴走",
+      "difficulty_star": 3,
+      "chapter": 3,
+      "enemy_1": {
+        "time": "3s 后",
+        "total_price": 20,
+        "config": [
+          {
+            "enemy": "量大脆皮",
+            "Probability": 1
+          }
+        ]
+      },
+      "enemy_2": {
+        "total_price": 0,
+        "config": [
+
+        ]
+      },
+      "enemy_3": {
+        "total_price": 0,
+        "config": [
+
+        ]
+      }
+    },
+    {
+      "level": 10,
+      "name": "矩阵雨",
+      "difficulty_star": 4,
+      "chapter": 3,
+      "enemy_1": {
+        "time": "3s 后",
+        "total_price": 30,
+        "config": [
+          {
+            "enemy": "精英步兵",
+            "Probability": 1
+          }
+        ]
+      },
+      "enemy_2": {
+        "total_price": 49,
+        "config": [
+          {
+            "enemy": "Boss级怪物",
+            "Probability": 1
+          }
+        ]
+      },
+      "enemy_3": {
+        "total_price": 0,
+        "config": [
+
+        ]
+      }
+    },
+    {
+      "level": 11,
+      "name": "量子云端",
+      "difficulty_star": 5,
+      "chapter": 3,
+      "enemy_1": {
+        "time": "3s 后",
+        "total_price": 60,
+        "config": [
+          {
+            "enemy": "精英步兵",
+            "Probability": 0.5
+          },
+          {
+            "enemy": "标准步兵",
+            "Probability": 0.5
+          }
+        ]
+      },
+      "enemy_2": {
+        "total_price": 20,
+        "config": [
+          {
+            "enemy": "普通侦察兵",
+            "Probability": 1
+          }
+        ]
+      },
+      "enemy_3": {
+        "total_price": 20,
+        "config": [
+          {
+            "enemy": "标准步兵",
+            "Probability": 1
+          }
+        ]
+      }
+    },
+    {
+      "level": 12,
+      "name": "霓虹高速",
+      "difficulty_star": 5,
+      "chapter": 3,
+      "enemy_1": {
+        "time": "3s 后",
+        "total_price": 49,
+        "config": [
+          {
+            "enemy": "Boss级怪物",
+            "Probability": 1
+          }
+        ]
+      },
+      "enemy_2": {
+        "total_price": 100,
+        "config": [
+          {
+            "enemy": "巨型坦克",
+            "Probability": 0.5
+          },
+          {
+            "enemy": "精英卫兵",
+            "Probability": 0.5
+          }
+        ]
+      },
+      "enemy_3": {
+        "total_price": 60,
+        "config": [
+          {
+            "enemy": "量大脆皮",
+            "Probability": 0.25
+          },
+          {
+            "enemy": "普通侦察兵",
+            "Probability": 0.25
+          },
+          {
+            "enemy": "标准步兵",
+            "Probability": 0.25
+          },
+          {
+            "enemy": "精英卫兵",
+            "Probability": 0.25
+          }
+        ]
+      }
+    },
+    {
+      "level": 13,
+      "name": "纳米蜂群",
+      "difficulty_star": 4,
+      "chapter": 4,
+      "enemy_1": {
+        "time": "3s 后",
+        "total_price": 200,
+        "config": [
+          {
+            "enemy": "巨型坦克",
+            "Probability": 1
+          }
+        ]
+      },
+      "enemy_2": {
+        "total_price": 0,
+        "config": [
+
+        ]
+      },
+      "enemy_3": {
+        "total_price": 0,
+        "config": [
+
+        ]
+      }
+    },
+    {
+      "level": 14,
+      "name": "防火墙要塞",
+      "difficulty_star": 5,
+      "chapter": 4,
+      "enemy_1": {
+        "time": "3s 后",
+        "total_price": 100,
+        "config": [
+          {
+            "enemy": "巨型坦克",
+            "Probability": 0.5
+          },
+          {
+            "enemy": "精英卫兵",
+            "Probability": 0.5
+          }
+        ]
+      },
+      "enemy_2": {
+        "total_price": 100,
+        "config": [
+          {
+            "enemy": "标准步兵",
+            "Probability": 0.5
+          },
+          {
+            "enemy": "精英卫兵",
+            "Probability": 0.5
+          }
+        ]
+      },
+      "enemy_3": {
+        "total_price": 0,
+        "config": [
+
+        ]
+      }
+    },
+    {
+      "level": 15,
+      "name": "隐形迷彩",
+      "difficulty_star": 5,
+      "chapter": 4,
+      "enemy_1": {
+        "time": "3s 后",
+        "total_price": 200,
+        "config": [
+          {
+            "enemy": "普通侦察兵",
+            "Probability": 0.33
+          },
+          {
+            "enemy": "标准步兵",
+            "Probability": 0.33
+          },
+          {
+            "enemy": "精英卫兵",
+            "Probability": 0.34
+          }
+        ]
+      },
+      "enemy_2": {
+        "total_price": 100,
+        "config": [
+          {
+            "enemy": "标准步兵",
+            "Probability": 0.33
+          },
+          {
+            "enemy": "量大脆皮",
+            "Probability": 0.33
+          },
+          {
+            "enemy": "普通侦察兵",
+            "Probability": 0.34
+          }
+        ]
+      },
+      "enemy_3": {
+        "total_price": 0,
+        "config": [
+
+        ]
+      }
+    },
+    {
+      "level": 16,
+      "name": "终极核心战",
+      "difficulty_star": 5,
+      "chapter": 4,
+      "enemy_1": {
+        "time": "3s 后",
+        "total_price": 200,
+        "config": [
+          {
+            "enemy": "普通侦察兵",
+            "Probability": 0.5
+          },
+          {
+            "enemy": "标准步兵",
+            "Probability": 0.5
+          }
+          
+        ]
+      },
+      "enemy_2": {
+        "total_price": 300,
+        "config": [
+          {
+            "enemy": "标准步兵",
+            "Probability": 1
+          }
+          
+        ]
+      },
+      "enemy_3": {
+        "total_price": 200,
+        "config": [
+          {
+            "enemy": "巨型坦克",
+            "Probability": 0.5
+          },
+          {
+            "enemy": "Boss级怪物",
+            "Probability": 0.5
+          }
+        ]
+      }
+    }
+  ]
+}
